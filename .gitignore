@@ -1,0 +1,4 @@
+.DS_Store
+# Source media stays local. The site uses the optimized copies in assets/.
+/videos/
+/graphics/

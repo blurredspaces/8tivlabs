@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8tivLabs: Cultural engineers</title>
+<meta name="description" content="8tivLabs is a creative agency of cultural engineers. We build brands that live inside culture through strategy, production, branding and design.">
+<!-- Draft: remove this line at launch so search engines can list the site. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#231f20">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+[hidden]{display:none !important}
+body{margin:0;background:#231f20}
+a{color:#ffffff;text-decoration:none}
+a:hover{color:#e82c2e}
+a:focus-visible,button:focus-visible{outline:2px solid #ffffff;outline-offset:4px;border-radius:2px}
+section{scroll-margin-top:72px}
+.link{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;transition:color .15s ease}
+.nav-item{color:#ffffff;transition:color .15s ease}
+.nav-item:hover{color:#ffffff;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+.nav-item:active{color:#e82c2e}
+.nav-item[data-on="true"]{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+.sub-item{color:#ffffff;transition:background-color .15s ease}
+.sub-item:hover,.sub-item:focus-visible{background-color:#e82c2e;color:#ffffff}
+.sub-item:active{background-color:#c91f21}
+.caret{transition:transform .25s cubic-bezier(.2,.8,.2,1)}
+.caret[data-open="true"]{transform:rotate(180deg)}
+.ctl{transition:background-color .15s ease,color .15s ease}
+.ctl:hover{background-color:#ffffff !important;color:#231f20 !important}
+.ctl:active{transform:scale(.97)}
+.svc{transition:color .25s cubic-bezier(.2,.8,.2,1),transform .45s cubic-bezier(.2,.8,.2,1)}
+.svc[data-on="true"]{color:#e82c2e !important;transform:translateX(16px)}
+.svc:hover{color:#e82c2e !important}
+.tile img{transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.tile:hover img{transform:scale(1.025)}
+.tile:hover .tile-t{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+.tile:active .tile-t{color:#e82c2e}
+.solid{transition:background-color .15s ease,color .15s ease}
+.solid:hover{background-color:#ffffff !important;color:#231f20 !important}
+.solid:active{transform:scale(.98)}
+.on-red:hover{color:#231f20 !important}
+.mob{display:none !important}
+@media (max-width: 860px){
+  .desk{display:none !important}
+  .mob{display:flex !important}
+  .hold-hint{display:none !important}
+}
+@media (prefers-reduced-motion: no-preference){html{scroll-behavior:smooth}}
+@media (prefers-reduced-motion: reduce){
+  .svc,.tile img,.caret,.ctl,.solid{transition:none}
+}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, ui-sans-serif, sans-serif; color: #ffffff; background: #231f20; line-height: 1.5; font-size: 16px; overflow-x: clip;">
+
+  <!-- Navigation -->
+  <header data-header style="position: fixed; top: 0; left: 0; right: 0; z-index: 30; background: rgba(35,31,32,0); transition: background-color .25s ease;">
+    <nav aria-label="Main" style="height: 80px; padding: 0 clamp(20px, 3vw, 40px); display: flex; align-items: center; justify-content: space-between; gap: 24px;">
+      <a href="#top" aria-label="8tivLabs home" style="display: flex; align-items: center; min-height: 48px;">
+        <img src="assets/logo.png" alt="8tivLabs" style="height: 52px; width: auto; display: block;">
+      </a>
+
+      <div class="desk" style="display: flex; align-items: center; gap: clamp(24px, 3vw, 44px); font-size: 17px; font-weight: 500;">
+        <a class="nav-item" data-attr-data-on="onWork" href="#work" style="display: inline-flex; align-items: center; min-height: 48px;">Work</a>
+        <a class="nav-item" data-attr-data-on="onAbout" href="#about" style="display: inline-flex; align-items: center; min-height: 48px;">About</a>
+        <div data-on-mouseenter="openSub" data-on-mouseleave="closeSub" data-on-focusout="blurSub" data-on-keydown="keySub" style="position: relative;">
+          <button class="nav-item" data-attr-data-on="onServices" type="button" data-attr-aria-expanded="subOpen" aria-controls="services-menu" data-on-click="toggleSub" style="display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0; border: 0; background: none; font: inherit; cursor: pointer;">
+            Services
+            <svg class="caret" data-attr-data-open="subOpen" width="10" height="7" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1.25l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"></path></svg>
+          </button>
+          <div data-if="subOpen" hidden>
+            <div id="services-menu" style="position: absolute; top: 100%; left: 50%; transform: translateX(-50%); padding-top: 8px;">
+              <div style="width: 316px; background: #231f20; border: 1px solid rgba(255,255,255,0.16); border-radius: 4px; overflow: hidden; box-shadow: 0 24px 60px -12px rgba(0,0,0,0.6);">
+                <a class="sub-item" href="#services" data-on-click="pick0" style="display: flex; align-items: center; min-height: 60px; padding: 0 20px; font-size: 18px;">Creator Culture Strategy</a>
+                <a class="sub-item" href="#services" data-on-click="pick1" style="display: flex; align-items: center; min-height: 60px; padding: 0 20px; font-size: 18px; border-top: 1px solid rgba(255,255,255,0.16);">Production</a>
+                <a class="sub-item" href="#services" data-on-click="pick2" style="display: flex; align-items: center; min-height: 60px; padding: 0 20px; font-size: 18px; border-top: 1px solid rgba(255,255,255,0.16);">Branding + Design</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a class="nav-item" data-attr-data-on="onIp" href="#ip" style="display: inline-flex; align-items: center; min-height: 48px;">IP</a>
+        <a class="nav-item" data-attr-data-on="onContact" href="#contact" style="display: inline-flex; align-items: center; min-height: 48px;">Contact</a>
+      </div>
+
+      <button class="mob nav-item" type="button" data-attr-aria-expanded="menuOpen" data-on-click="openMenu" style="align-items: center; min-height: 48px; padding: 0 4px; border: 0; background: none; font: inherit; font-size: 18px; font-weight: 500; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; cursor: pointer;">Menu</button>
+    </nav>
+  </header>
+
+  <!-- Phone menu -->
+  <div data-if="menuOpen" hidden>
+    <div role="dialog" aria-modal="true" aria-label="Menu" data-on-keydown="keyMenu" style="position: fixed; inset: 0; z-index: 40; background: #231f20; overflow-y: auto; display: flex; flex-direction: column;">
+      <div style="height: 80px; flex: 0 0 80px; padding: 0 20px; display: flex; align-items: center; justify-content: space-between;">
+        <img src="assets/logo.png" alt="8tivLabs" style="height: 52px; width: auto; display: block;">
+        <button data-autofocus class="nav-item" type="button" data-on-click="closeMenu" style="min-height: 48px; padding: 0 4px; border: 0; background: none; font: inherit; font-size: 18px; font-weight: 500; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; cursor: pointer;">Close</button>
+      </div>
+      <div style="margin-top: auto; padding: 24px 20px 40px; display: flex; flex-direction: column; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 44px; line-height: 1.2; letter-spacing: -0.02em;">
+        <a href="#work" data-on-click="closeMenu" style="padding: 4px 0;">Work</a>
+        <a href="#about" data-on-click="closeMenu" style="padding: 4px 0;">About</a>
+        <button type="button" data-attr-aria-expanded="mobSubOpen" data-on-click="toggleMobSub" style="display: flex; align-items: center; justify-content: space-between; padding: 4px 0; border: 0; background: none; color: #ffffff; font: inherit; letter-spacing: inherit; text-align: left; cursor: pointer;">
+          Services
+          <svg class="caret" data-attr-data-open="mobSubOpen" width="24" height="16" viewBox="0 0 10 7" aria-hidden="true"><path d="M1 1.25l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1"></path></svg>
+        </button>
+        <div data-if="mobSubOpen" hidden>
+          <div style="display: flex; flex-direction: column; padding: 4px 0 12px; font-size: 24px; letter-spacing: -0.01em;">
+            <a href="#services" data-on-click="pick0" style="display: flex; align-items: center; min-height: 48px; color: #e82c2e;">Creator Culture Strategy</a>
+            <a href="#services" data-on-click="pick1" style="display: flex; align-items: center; min-height: 48px; color: #e82c2e;">Production</a>
+            <a href="#services" data-on-click="pick2" style="display: flex; align-items: center; min-height: 48px; color: #e82c2e;">Branding + Design</a>
+          </div>
+        </div>
+        <a href="#ip" data-on-click="closeMenu" style="padding: 4px 0;">IP</a>
+        <a href="#contact" data-on-click="closeMenu" style="padding: 4px 0;">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero: the reel as red dots, the 8 mark as a window onto the real footage -->
+  <section id="top" data-ref="hero" aria-label="Intro" style="position: relative; height: min(100vh, max(62vw, 820px)); min-height: 560px; overflow: hidden; background: #0d0809; user-select: none; -webkit-user-select: none; touch-action: pan-y;">
+    <video data-ref="video" autoplay muted loop playsinline preload="auto" poster="assets/hero-poster.jpg" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block;">
+      <source src="assets/hero.mp4" type="video/mp4">
+    </video>
+    <canvas data-ref="canvas" role="img" aria-label="The 8tivLabs sizzle reel drawn in red dots, with the 8 mark revealing the real footage" style="position: absolute; inset: 0; width: 100%; height: 100%; display: block;"></canvas>
+
+    <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 0 clamp(20px, 3vw, 40px) clamp(24px, 3vw, 40px); display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; pointer-events: none;">
+      <h1 style="margin: 0; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: clamp(38px, 5.2vw, 84px); line-height: 1.05; letter-spacing: -0.03em; max-width: 13ch;">We engineer brands that live inside culture.</h1>
+      <div style="display: flex; align-items: center; gap: 12px; pointer-events: auto;">
+        <span class="hold-hint" style="margin-right: 8px; font-size: 16px;">Hold to see the footage</span>
+        <button class="mob ctl" type="button" data-attr-aria-pressed="full" data-on-click="toggleFull" style="align-items: center; height: 48px; padding: 0 20px; border: 1px solid #ffffff; border-radius: 999px; background: rgba(13,8,9,0.6); color: #ffffff; font: inherit; font-weight: 500; cursor: pointer;" data-text="fullLabel">Show the footage</button>
+        <button class="ctl" type="button" data-attr-aria-label="pauseLabel" data-on-click="togglePause" style="width: 48px; height: 48px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #ffffff; border-radius: 999px; background: rgba(13,8,9,0.6); color: #ffffff; cursor: pointer;">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path data-attr-d="pauseIcon" d="M3 2h3.5v12H3zM9.5 2H13v12H9.5z" fill="currentColor"></path></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work -->
+  <section id="work" style="padding: clamp(80px, 9vw, 128px) clamp(20px, 3vw, 40px);">
+    <h2 style="margin: 0 0 clamp(32px, 4vw, 48px); font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Work</h2>
+    <div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 48px clamp(16px, 2vw, 32px);">
+      <button class="tile" type="button" data-on-click="openShox" style="flex: 3 1 min(100%, 520px); min-width: 0; padding: 0; border: 0; background: none; color: #ffffff; font: inherit; text-align: left; cursor: pointer;">
+        <span style="display: block; overflow: hidden; border-radius: 2px;"><img src="assets/shox-z.jpg" alt="Nike Shox Z creator post on a phone, on an orange ground" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover;"></span>
+        <span class="tile-t" style="display: block; margin-top: 16px; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Nike: Shox Z Creator Launch</span>
+        <span style="display: block; margin-top: 6px; color: #a8a4a5;">Creator campaign. Play the film.</span>
+      </button>
+      <div style="flex: 2 1 min(100%, 340px); min-width: 0;">
+        <img src="assets/aws-still.jpg" alt="Animated host in a grey AWS hoodie, standing in a warehouse" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 2px;">
+        <h3 style="margin: 16px 0 0; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Amazon: The AWS SAM Story</h3>
+        <p style="margin: 6px 0 0; color: #a8a4a5;">Film and motion graphics</p>
+      </div>
+    </div>
+    <div style="margin-top: clamp(48px, 6vw, 96px); border-top: 1px solid rgba(255,255,255,0.16);">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 24px; padding: 24px 0; border-bottom: 1px solid rgba(255,255,255,0.16);"><h3 style="margin: 0; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Nike: Booker Americana</h3><span style="color: #a8a4a5;">Brand campaign, film</span></div>
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 24px; padding: 24px 0; border-bottom: 1px solid rgba(255,255,255,0.16);"><h3 style="margin: 0; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Thrive Chicago: [project name]</h3><span style="color: #a8a4a5;">Youth initiative</span></div>
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 24px; padding: 24px 0; border-bottom: 1px solid rgba(255,255,255,0.16);"><h3 style="margin: 0; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Red Bull: [project name]</h3><span style="color: #a8a4a5;">Experiential activation</span></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" style="scroll-margin-top: 136px; padding: 0 clamp(20px, 3vw, 40px) clamp(80px, 9vw, 128px);">
+    <div style="display: flex; flex-wrap: wrap; gap: 24px clamp(32px, 6vw, 96px); padding-bottom: clamp(64px, 7vw, 96px);">
+      <h2 style="margin: 0; flex: 1 1 min(100%, 340px); font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: clamp(28px, 3.5vw, 44px); line-height: 1.15; letter-spacing: -0.02em; max-width: 14ch;">Cultural fluency with a creative edge.</h2>
+      <p style="margin: 0; flex: 1 1 min(100%, 340px); font-size: 19px; line-height: 1.65; max-width: 56ch;">8tivLabs is a creative agency of cultural engineers, based in Chicago with a team in New York. From iconic brands to city-backed youth initiatives, our work lives inside culture. We translate viral moments into brands with soul and structure.</p>
+    </div>
+    <div style="border-top: 1px solid rgba(255,255,255,0.16); padding-top: clamp(40px, 5vw, 64px);">
+      <h3 style="margin: 0 0 24px; font-size: 19px; font-weight: 500;">Working with</h3>
+      <ul data-ref="clients" style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px clamp(20px, 2.6vw, 40px); font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: clamp(28px, 4.2vw, 64px); line-height: 1.25; letter-spacing: -0.03em; color: #e82c2e; cursor: default;">
+        <li>Nike</li><li>Jordan Brand</li><li>Amazon Web Services</li><li>Red Bull</li><li>New Era</li><li>Def Jam</li><li>Island Records</li><li>Vevo</li><li>Planet Fitness</li><li>Premera</li><li>ComEd</li><li>Chicago Public Schools</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" style="padding: clamp(64px, 7vw, 96px) clamp(20px, 3vw, 40px); background: #0d0809;">
+    <h2 style="margin: 0 0 24px; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Services</h2>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px clamp(32px, 5vw, 80px);">
+      <div style="flex: 1.3 1 min(100%, 480px); min-width: 0; display: flex; flex-direction: column;">
+        <button class="svc" data-attr-data-on="svc0" type="button" data-attr-aria-pressed="svc0" data-on-mouseenter="show0" data-on-focusin="show0" data-on-click="show0" style="padding: 10px 0; border: 0; background: none; color: #ffffff; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: clamp(30px, 4.2vw, 64px); line-height: 1.1; letter-spacing: -0.03em; text-align: left; cursor: pointer;">Creator Culture Strategy</button>
+        <button class="svc" data-attr-data-on="svc1" type="button" data-attr-aria-pressed="svc1" data-on-mouseenter="show1" data-on-focusin="show1" data-on-click="show1" style="padding: 10px 0; border: 0; background: none; color: #ffffff; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: clamp(30px, 4.2vw, 64px); line-height: 1.1; letter-spacing: -0.03em; text-align: left; cursor: pointer;">Production</button>
+        <button class="svc" data-attr-data-on="svc2" type="button" data-attr-aria-pressed="svc2" data-on-mouseenter="show2" data-on-focusin="show2" data-on-click="show2" style="padding: 10px 0; border: 0; background: none; color: #ffffff; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: clamp(30px, 4.2vw, 64px); line-height: 1.1; letter-spacing: -0.03em; text-align: left; cursor: pointer;">Branding + Design</button>
+        <div style="margin-top: 32px; min-height: 96px; max-width: 46ch; font-size: 19px; line-height: 1.65;">
+          <div data-if="svc0" hidden><p style="margin: 0;">We find the creators and communities already moving a culture, then plan how a brand earns its place with them.</p></div>
+          <div data-if="svc1" hidden><p style="margin: 0;">Commercials, documentaries, live activations and motion graphics. We write it, shoot it and finish it.</p></div>
+          <div data-if="svc2" hidden><p style="margin: 0;">Names, marks and visual systems that hold up on a jersey, a stage and a phone.</p></div>
+        </div>
+      </div>
+      <canvas data-ref="glyph" aria-hidden="true" style="flex: 1 1 min(100%, 340px); min-width: 0; width: 100%; max-width: 600px; aspect-ratio: 1 / 1; display: block; margin: 0 auto; touch-action: pan-y;"></canvas>
+    </div>
+  </section>
+
+  <!-- IP -->
+  <section id="ip" style="padding: clamp(80px, 9vw, 128px) clamp(20px, 3vw, 40px);">
+    <div style="display: flex; flex-wrap: wrap; gap: 24px clamp(32px, 6vw, 96px); padding-bottom: clamp(40px, 5vw, 64px);">
+      <h2 style="margin: 0; flex: 1 1 min(100%, 340px); font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: clamp(28px, 3.5vw, 44px); line-height: 1.15; letter-spacing: -0.02em;">IP: the ideas we own.</h2>
+      <p style="margin: 0; flex: 1 1 min(100%, 340px); font-size: 19px; line-height: 1.65; max-width: 56ch;">Not everything we make starts with a brief. These are the properties we create, produce and own ourselves.</p>
+    </div>
+    <div style="border-top: 1px solid rgba(255,255,255,0.16);">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 24px; padding: 24px 0; border-bottom: 1px solid rgba(255,255,255,0.16);"><h3 style="margin: 0; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">[IP title]</h3><span style="color: #a8a4a5;">[What it is]</span></div>
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 24px; padding: 24px 0; border-bottom: 1px solid rgba(255,255,255,0.16);"><h3 style="margin: 0; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">[IP title]</h3><span style="color: #a8a4a5;">[What it is]</span></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" style="background: #e82c2e; padding: clamp(80px, 9vw, 128px) clamp(20px, 3vw, 40px);">
+    <h2 style="margin: 0; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: clamp(44px, 7vw, 104px); line-height: 1.05; letter-spacing: -0.03em; max-width: 14ch;">Got a moment worth building?</h2>
+    <div style="margin-top: clamp(32px, 4vw, 56px); display: flex; flex-wrap: wrap; align-items: center; gap: 20px 32px;">
+      <a class="solid" href="mailto:connect@8tivlabs.com" style="display: inline-flex; align-items: center; min-height: 56px; padding: 0 28px; border-radius: 999px; background: #231f20; color: #ffffff; font-weight: 500; font-size: 17px;">Start a project</a>
+      <a class="link on-red" href="mailto:connect@8tivlabs.com" style="display: inline-flex; align-items: center; min-height: 48px; font-size: 24px; font-weight: 500;">connect@8tivlabs.com</a>
+    </div>
+  </section>
+
+  <footer style="padding: 48px clamp(20px, 3vw, 40px); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 32px;">
+    <img src="assets/logo.png" alt="8tivLabs" style="height: 88px; width: auto; display: block;">
+    <address style="font-style: normal; color: #a8a4a5;">207 E. Ohio St., Suite 150<br>Chicago, IL</address>
+    <div style="display: flex; flex-wrap: wrap; gap: 0 24px;">
+      <a class="link" href="#instagram" style="display: inline-flex; align-items: center; min-height: 44px;">Instagram</a>
+      <a class="link" href="#linkedin" style="display: inline-flex; align-items: center; min-height: 44px;">LinkedIn</a>
+      <a class="link" href="#vimeo" style="display: inline-flex; align-items: center; min-height: 44px;">Vimeo</a>
+    </div>
+    <span style="color: #a8a4a5;">© 2026 8tivLabs</span>
+  </footer>
+
+  <!-- Lightbox: Nike Shox Z -->
+  <div data-if="shoxOpen" hidden>
+    <div role="dialog" aria-modal="true" aria-label="Nike: Shox Z Creator Launch" data-on-keydown="keyShox" style="position: fixed; inset: 0; z-index: 50; display: flex; align-items: center; justify-content: center; padding: clamp(16px, 4vw, 56px); box-sizing: border-box;">
+      <button type="button" tabindex="-1" aria-label="Close film" data-on-click="closeShox" style="position: absolute; inset: 0; border: 0; padding: 0; background: rgba(13,8,9,0.94); cursor: pointer;"></button>
+      <div style="position: relative; width: 100%; max-width: 1200px; display: flex; flex-direction: column; gap: 16px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 16px;">
+          <p style="margin: 0; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: clamp(18px, 2vw, 26px); letter-spacing: -0.02em;">Nike: Shox Z Creator Launch</p>
+          <button data-autofocus class="nav-item" type="button" data-on-click="closeShox" style="min-height: 48px; padding: 0 4px; border: 0; background: none; font: inherit; font-size: 18px; font-weight: 500; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; cursor: pointer;">Close</button>
+        </div>
+        <div style="position: relative; border-radius: 2px; overflow: hidden;">
+          <div data-film="1148143279" data-title="Nike: Shox Z Creator Launch" style="width: 100%; aspect-ratio: 16 / 9; background: #0d0809;"></div>
+        </div>
+        <a class="link" href="https://vimeo.com/1148143279" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; align-self: flex-start; min-height: 44px;">Open on Vimeo</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+<script>
+const TAU = Math.PI * 2;
+const DOT = 13; // spacing of the hero dots, in px
+const HALFTONE_URL = 'assets/halftone.json';
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+const smooth = (a, b, v) => { const t = clamp((v - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
+
+// The four pieces of the 8tivLabs mark, traced from the logo file. Centre 499.5, 331; height 662.
+const MARK = [
+  'M497 0C572 0 634 52 634 115C634 185 584 229 497 229C410 229 361 185 361 115C361 52 422 0 497 0Z',
+  'M497 373C588 373 651 435 651 520C651 603 588 662 497 662C406 662 345 603 345 520C345 435 406 373 497 373Z',
+  'M169 159C180 225 225 272 289 297C235 322 190 362 169 413Z',
+  'M830 159C819 225 774 272 709 297C764 322 809 362 830 413Z'
+];
+
+class Site {
+  constructor() {
+    this.state = { scrolled: false, section: '', subOpen: false, menuOpen: false, mobSubOpen: true, shoxOpen: false, svc: 0, paused: false, full: false };
+    this.els = {};
+    document.querySelectorAll('[data-ref]').forEach((el) => { this.els[el.dataset.ref] = el; });
+    this.svcTouched = false;
+  }
+
+  on(target, type, fn, opts) {
+    target.addEventListener(type, fn, opts);
+  }
+
+  setState(next, done) {
+    Object.assign(this.state, next);
+    this.render();
+    if (done) done();
+  }
+
+  // Wire data-on-*, data-attr-*, data-if and data-text to the values in vals().
+  bind() {
+    const each = (el, prefix, fn) => Array.prototype.slice.call(el.attributes).forEach((a) => { if (a.name.indexOf(prefix) === 0) fn(a.name.slice(prefix.length), a.value); });
+    this.outputs = [];
+    document.querySelectorAll('*').forEach((el) => {
+      each(el, 'data-on-', (type, name) => el.addEventListener(type, (e) => this.vals()[name](e)));
+      each(el, 'data-attr-', (attr, name) => this.outputs.push((v) => el.setAttribute(attr, v[name])));
+      if (el.dataset.text) this.outputs.push((v) => { el.textContent = v[el.dataset.text]; });
+      if (el.dataset.if) this.outputs.push((v) => this.toggle(el, !!v[el.dataset.if]));
+    });
+    this.render();
+  }
+
+  render() {
+    const v = this.vals();
+    this.outputs.forEach((f) => f(v));
+    document.querySelector('[data-header]').style.background = v.headerBg;
+  }
+
+  toggle(el, show) {
+    if (el.hidden === !show) return;
+    el.hidden = !show;
+    const film = el.querySelector('[data-film]');
+    if (film) film.innerHTML = show ? '<iframe src="https://player.vimeo.com/video/' + film.dataset.film + '?autoplay=1" title="' + film.dataset.title + '" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen style="width:100%;height:100%;border:0;display:block"></iframe>' : '';
+    const focus = el.querySelector('[data-autofocus]');
+    if (!focus) return;
+    if (show) { this.back = document.activeElement; focus.focus({ preventScroll: true }); }
+    else if (this.back) this.back.focus({ preventScroll: true });
+    document.documentElement.style.overflow = show ? 'hidden' : '';
+  }
+
+  start() {
+    this.bind();
+    this.mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+    this.still = this.mq.matches;
+    this.pieces = MARK.map((d) => new Path2D(d));
+    this.setupHero();
+    this.setupGlyph();
+    this.setupClients();
+    this.on(window, 'scroll', () => this.onScroll(), { passive: true });
+    this.on(window, 'resize', () => this.resize());
+    this.on(this.mq, 'change', () => { this.still = this.mq.matches; this.syncVideo(); this.kick(); });
+    this.on(document, 'visibilitychange', () => this.kick());
+    this.resize();
+    this.onScroll();
+    this.syncVideo();
+    this.kick();
+    fetch(HALFTONE_URL).then((r) => r.json()).then((j) => {
+      const bin = atob(j.d);
+      const px = new Uint8Array(bin.length * 2);
+      for (let i = 0; i < bin.length; i++) { const c = bin.charCodeAt(i); px[i * 2] = c >> 4; px[i * 2 + 1] = c & 15; }
+      const stride = j.w * j.h + ((j.w * j.h) % 2);
+      this.film = { w: j.w, h: j.h, fps: j.fps, n: j.n, stride: stride, px: px };
+      this.kick();
+    }).catch(() => {});
+  }
+
+  onScroll() {
+    const y = window.scrollY || 0;
+    const scrolled = y > 40;
+    let section = '';
+    ['work', 'about', 'services', 'ip', 'contact'].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el && el.getBoundingClientRect().top < 200) section = id;
+    });
+    if (scrolled !== this.state.scrolled || section !== this.state.section) this.setState({ scrolled: scrolled, section: section });
+    this.kick();
+  }
+
+  syncVideo() {
+    const v = this.els.video;
+    if (!v) return;
+    v.muted = true;
+    if (this.still || this.state.paused) { v.pause(); return; }
+    const p = v.play();
+    if (p && p.catch) p.catch(() => {});
+  }
+
+  resize() {
+    const c = this.els.canvas;
+    if (c) {
+      const W = c.clientWidth, H = c.clientHeight, dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+      c.width = Math.round(W * dpr); c.height = Math.round(H * dpr);
+      const small = W < 700;
+      const s = DOT * (small ? 0.75 : Math.max(1, W / 1700));
+      const cols = Math.ceil(W / s) + 1, rows = Math.ceil(H / s) + 1, n = cols * rows;
+      this.grid = { W: W, H: H, dpr: dpr, s: s, cols: cols, rows: rows, n: n, small: small, ox: new Float32Array(n), oy: new Float32Array(n), vx: new Float32Array(n), vy: new Float32Array(n) };
+      this.size = Math.min(H * 0.6, W * 0.82);
+      const h = this.home(0);
+      if (!this.parts) this.parts = MARK.map(() => ({ x: h.x, y: h.y, vx: 0, vy: 0 }));
+    }
+    const g = this.els.glyph;
+    if (g) {
+      const S = g.clientWidth, dpr = Math.min(window.devicePixelRatio || 1, 2);
+      g.width = g.height = Math.round(S * dpr);
+      this.gS = S; this.gD = dpr;
+    }
+    this.kick();
+  }
+
+  // Where the mark goes with nobody steering: a slow figure 8.
+  home(t) {
+    const g = this.grid;
+    const k = t * 0.55;
+    return g.small
+      ? { x: g.W * (0.5 + 0.2 * Math.sin(k * 2)), y: g.H * (0.37 + 0.14 * Math.sin(k)) }
+      : { x: g.W * (0.68 + 0.06 * Math.sin(k * 2)), y: g.H * (0.46 + 0.07 * Math.sin(k)) };
+  }
+
+  setupHero() {
+    const el = this.els.hero;
+    this.ptr = null; this.hold = false; this.open = 0; this.t = 0; this.lastMove = 0;
+    if (!el) return;
+    const at = (e) => { const r = this.els.canvas.getBoundingClientRect(); const k = this.grid.W / (r.width || 1); this.ptr = { x: (e.clientX - r.left) * k, y: (e.clientY - r.top) * k, touch: e.pointerType === 'touch' }; this.lastMove = this.now || 0; this.kick(); };
+    this.on(el, 'pointermove', at);
+    this.on(el, 'pointerdown', (e) => {
+      at(e);
+      if (e.pointerType !== 'touch' && e.button === 0 && !e.target.closest('button,a')) this.hold = true;
+    });
+    this.on(el, 'pointerleave', () => { this.ptr = null; this.hold = false; });
+    const up = () => { this.hold = false; if (this.ptr && this.ptr.touch) this.ptr = null; };
+    this.on(window, 'pointerup', up);
+    this.on(window, 'pointercancel', up);
+  }
+
+  setupClients() {
+    const el = this.els.clients;
+    if (!el) return;
+    this.names = Array.prototype.slice.call(el.children);
+    this.on(el, 'pointermove', (e) => { if (e.pointerType === 'touch') return; this.namePtr = { x: e.clientX, y: e.clientY }; this.kick(); });
+    this.on(el, 'pointerleave', () => { this.namePtr = null; this.kick(); });
+  }
+
+  setupGlyph() {
+    const g = this.els.glyph;
+    if (!g) return;
+    const fill = (test, spacing) => {
+      const pts = [];
+      for (let y = -1; y <= 1; y += spacing) for (let x = -1; x <= 1; x += spacing) if (test(x, y)) pts.push([x, y]);
+      return pts;
+    };
+    // Strategy: a hub with communities around it.
+    const strategy = [];
+    const disc = (hx, hy, rings) => {
+      strategy.push([hx, hy]);
+      for (let q = 1; q <= rings; q++) for (let a = 0; a < q * 6; a++) strategy.push([hx + Math.cos(a / (q * 6) * TAU) * q * 0.044, hy + Math.sin(a / (q * 6) * TAU) * q * 0.044]);
+    };
+    disc(0, 0, 7);
+    for (let i = 0; i < 7; i++) {
+      const a = i / 7 * TAU - 0.4, rings = 2 + (i * 2) % 3, end = 0.72 - rings * 0.044;
+      disc(Math.cos(a) * 0.72, Math.sin(a) * 0.72, rings);
+      for (let d = 0.36; d < end - 0.02; d += 0.044) strategy.push([Math.cos(a) * d, Math.sin(a) * d]);
+    }
+    // Production: a frame with a play sign.
+    const production = fill((x, y) => {
+      const ax = Math.abs(x), ay = Math.abs(y);
+      if (ax < 0.94 && ay < 0.62 && (ax > 0.85 || ay > 0.53)) return true;
+      return x > -0.24 && x < 0.36 && ay < (0.36 - x) * 0.58;
+    }, 0.041);
+    // Branding: the 8tivLabs mark.
+    const c = document.createElement('canvas').getContext('2d');
+    const branding = fill((x, y) => this.pieces.some((p) => c.isPointInPath(p, 499.5 + x * 360, 331 + y * 360)), 0.041);
+    const N = Math.max(strategy.length, production.length, branding.length);
+    let seed = 8;
+    const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+    this.shapes = [strategy, production, branding].map((pts) => {
+      const p = pts.slice();
+      for (let i = p.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); const q = p[i]; p[i] = p[j]; p[j] = q; }
+      return Array.from({ length: N }, (_, i) => p[i % p.length]);
+    });
+    this.bits = this.shapes[0].map((p) => ({ x: p[0], y: p[1], vx: 0, vy: 0, k: 0.02 + rnd() * 0.05 }));
+    this.on(g, 'pointermove', (e) => { const r = g.getBoundingClientRect(); this.gPtr = { x: ((e.clientX - r.left) / r.width * 2 - 1) * 1.08, y: ((e.clientY - r.top) / r.height * 2 - 1) * 1.08 }; this.kick(); });
+    this.on(g, 'pointerleave', () => { this.gPtr = null; });
+  }
+
+  visible(el) {
+    if (!el) return false;
+    const r = el.getBoundingClientRect();
+    return r.bottom > 0 && r.top < window.innerHeight;
+  }
+
+  kick() {
+    if (this.raf) return;
+    this.raf = requestAnimationFrame((n) => this.frame(n));
+  }
+
+  frame(now) {
+    this.raf = 0;
+    const dt = Math.min(50, now - (this.now || now - 16.7));
+    this.now = now;
+    this.acc = (this.acc || 0) + dt;
+    let steps = 0;
+    while (this.acc >= 16 && steps < 3) { this.acc -= 16.67; steps++; }
+    if (this.acc > 50 || this.acc < 0) this.acc = 0;
+    const heroOn = this.visible(this.els.hero), glyphOn = this.visible(this.els.glyph), namesOn = this.visible(this.els.clients);
+    if (heroOn && this.grid) { for (let i = 0; i < steps; i++) this.stepHero(); this.drawHero(); }
+    if (glyphOn && this.gS) { for (let i = 0; i < steps; i++) this.stepGlyph(); this.drawGlyph(); }
+    if (namesOn) this.drawNames();
+    if (glyphOn && !this.svcTouched && !this.still) {
+      this.cycle = (this.cycle || 0) + dt;
+      if (this.cycle > 4200) { this.cycle = 0; this.setState({ svc: (this.state.svc + 1) % 3 }); }
+    }
+    if (!document.hidden && !this.still && (heroOn || glyphOn || namesOn)) this.kick();
+  }
+
+  stepHero() {
+    const g = this.grid;
+    if (!this.state.paused) this.t += 0.0167;
+    const idle = !this.ptr || (this.now - this.lastMove > 4000 && !this.hold);
+    const goal = idle || this.still ? this.home(this.t) : this.ptr;
+    const stiff = [0.06, 0.045, 0.028, 0.028];
+    this.parts.forEach((p, i) => {
+      if (this.still) { p.x = goal.x; p.y = goal.y; return; }
+      const k = idle ? stiff[i] * 0.4 : stiff[i];
+      p.vx = (p.vx + (goal.x - p.x) * k) * 0.8;
+      p.vy = (p.vy + (goal.y - p.y) * k) * 0.8;
+      p.x += p.vx; p.y += p.vy;
+    });
+    this.open += ((this.hold || this.state.full ? 1 : 0) - this.open) * (this.still ? 1 : 0.09);
+    // Dots are shoved aside by the mark and spring back.
+    const cx = (this.parts[0].x + this.parts[1].x) / 2, cy = (this.parts[0].y + this.parts[1].y) / 2;
+    const pvx = (this.parts[0].vx + this.parts[1].vx) / 2, pvy = (this.parts[0].vy + this.parts[1].vy) / 2;
+    const R = this.size * 0.95, R2 = R * R;
+    const ox = g.ox, oy = g.oy, vx = g.vx, vy = g.vy;
+    for (let r = 0, i = 0; r < g.rows; r++) for (let c = 0; c < g.cols; c++, i++) {
+      const dx = c * g.s + ox[i] - cx, dy = r * g.s + oy[i] - cy, d2 = dx * dx + dy * dy;
+      let fx = -ox[i] * 0.05, fy = -oy[i] * 0.05;
+      if (d2 < R2) {
+        const d = Math.sqrt(d2) || 1, f = (1 - d / R) * (1 - d / R);
+        fx += dx / d * f * 5 + pvx * f * 0.45;
+        fy += dy / d * f * 5 + pvy * f * 0.45;
+      }
+      vx[i] = (vx[i] + fx) * 0.84; vy[i] = (vy[i] + fy) * 0.84;
+      ox[i] += vx[i]; oy[i] += vy[i];
+    }
+  }
+
+  lum(x, y, box, off) {
+    const f = this.film;
+    const u = clamp((x - box.x) / box.w, 0, 0.9999) * (f.w - 1), v = clamp((y - box.y) / box.h, 0, 0.9999) * (f.h - 1);
+    const a = u | 0, b = v | 0, p = u - a, q = v - b, i = off + b * f.w + a, m = f.px;
+    return ((m[i] * (1 - p) + m[i + 1] * p) * (1 - q) + (m[i + f.w] * (1 - p) + m[i + f.w + 1] * p) * q) / 15;
+  }
+
+  drawHero() {
+    const g = this.grid, ctx = this.els.canvas.getContext('2d'), v = this.els.video;
+    const W = g.W, H = g.H, k = Math.max(W / 16, H / 9);
+    const box = { w: k * 16, h: k * 9, x: (W - k * 16) / 2, y: (H - k * 9) / 2 };
+    ctx.setTransform(g.dpr, 0, 0, g.dpr, 0, 0);
+    ctx.fillStyle = '#0d0809';
+    ctx.fillRect(0, 0, W, H);
+    const cx = (this.parts[0].x + this.parts[1].x) / 2, cy = (this.parts[0].y + this.parts[1].y) / 2, S = this.size;
+    const time = v ? v.currentTime : 0;
+    const off = this.film ? (Math.floor(time * this.film.fps) % this.film.n) * this.film.stride : 0;
+    const near = new Path2D(), mid = new Path2D(), far = new Path2D();
+    const textW = g.small ? W : W * 0.56, textTop = H * (g.small ? 0.6 : 0.56);
+    for (let r = 0, i = 0; r < g.rows; r++) for (let c = 0; c < g.cols; c++, i++) {
+      const hx = c * g.s, hy = r * g.s, x = hx + g.ox[i], y = hy + g.oy[i];
+      const L = this.film ? this.lum(hx, hy, box, off) : 0.35 + 0.3 * Math.sin(hx * 0.012 + this.t) * Math.cos(hy * 0.014 - this.t * 0.7);
+      const d = Math.hypot(x - cx, y - cy) / S;
+      let rad = Math.pow(L, 1.15) * g.s * 0.56 * smooth(0.36, 0.72, d);
+      rad *= 1 - 0.55 * smooth(textTop - 90, textTop + 40, hy) * (1 - smooth(textW - 160, textW, hx));
+      rad *= 0.35 + 0.65 * smooth(56, 130, hy);
+      if (hx > W - (g.small ? W : 400)) rad *= 0.35 + 0.65 * smooth(70, 130, H - hy);
+      if (rad < 0.45) continue;
+      const path = d < 1.0 ? near : d < 1.5 ? mid : far;
+      path.moveTo(x + rad, y);
+      path.arc(x, y, rad, 0, TAU);
+    }
+    ctx.fillStyle = '#9e1416'; ctx.fill(far);
+    ctx.fillStyle = '#c91f21'; ctx.fill(mid);
+    ctx.fillStyle = '#e82c2e'; ctx.fill(near);
+
+    const window8 = new Path2D(), z = S / 662;
+    this.pieces.forEach((p, i) => window8.addPath(p, new DOMMatrix([z, 0, 0, z, this.parts[i].x - 499.5 * z, this.parts[i].y - 331 * z])));
+    const film = (clip) => {
+      ctx.save();
+      ctx.clip(clip);
+      if (v && v.readyState >= 2) ctx.drawImage(v, box.x, box.y, box.w, box.h);
+      else { ctx.fillStyle = '#e82c2e'; ctx.fillRect(0, 0, W, H); }
+      if (this.open > 0.004) {
+        const shade = ctx.createLinearGradient(0, H * 0.45, 0, H);
+        shade.addColorStop(0, 'rgba(13,8,9,0)');
+        shade.addColorStop(1, 'rgba(13,8,9,' + (0.7 * this.open) + ')');
+        ctx.fillStyle = shade;
+        ctx.fillRect(0, 0, W, H);
+      }
+      ctx.restore();
+    };
+    film(window8);
+    if (this.open > 0.004) {
+      const iris = new Path2D();
+      iris.arc(cx, cy, this.open * Math.hypot(Math.max(cx, W - cx), Math.max(cy, H - cy)) * 1.02, 0, TAU);
+      film(iris);
+    }
+  }
+
+  stepGlyph() {
+    const to = this.shapes[this.state.svc], m = this.gPtr;
+    this.bits.forEach((b, i) => {
+      let fx = (to[i][0] - b.x) * b.k, fy = (to[i][1] - b.y) * b.k;
+      if (m) {
+        const dx = b.x - m.x, dy = b.y - m.y, d = Math.hypot(dx, dy) || 1;
+        if (d < 0.34) { const f = (0.34 - d) * 0.09; fx += dx / d * f; fy += dy / d * f; }
+      }
+      b.vx = (b.vx + fx) * 0.82; b.vy = (b.vy + fy) * 0.82;
+      if (this.still) { b.x = to[i][0]; b.y = to[i][1]; } else { b.x += b.vx; b.y += b.vy; }
+    });
+  }
+
+  drawGlyph() {
+    const ctx = this.els.glyph.getContext('2d'), S = this.gS, h = S / 2, k = h / 1.08;
+    ctx.setTransform(this.gD, 0, 0, this.gD, 0, 0);
+    ctx.clearRect(0, 0, S, S);
+    ctx.fillStyle = '#e82c2e';
+    ctx.beginPath();
+    this.bits.forEach((b, i) => {
+      const r = S * 0.0076 * (this.still ? 1 : 1 + 0.22 * Math.sin(this.now * 0.002 + b.x * 4 + b.y * 3));
+      const x = h + b.x * k, y = h + b.y * k;
+      ctx.moveTo(x + r, y);
+      ctx.arc(x, y, r, 0, TAU);
+    });
+    ctx.fill();
+  }
+
+  // Client names warm to white near the cursor; on touch a slow wave does it.
+  drawNames() {
+    const coarse = window.matchMedia('(hover: none)').matches;
+    this.names.forEach((el, i) => {
+      let w = 0;
+      if (this.namePtr) {
+        const r = el.getBoundingClientRect();
+        const dx = Math.max(r.left - this.namePtr.x, 0, this.namePtr.x - r.right), dy = Math.max(r.top - this.namePtr.y, 0, this.namePtr.y - r.bottom);
+        w = 1 - smooth(0, 190, Math.hypot(dx, dy));
+      } else if (coarse && !this.still) {
+        const at = (this.now * 0.0022) % (this.names.length + 3);
+        w = 1 - smooth(0, 1.6, Math.abs(at - i - 1));
+      }
+      el._w = this.still ? w : (el._w || 0) + (w - (el._w || 0)) * 0.16;
+      const m = (a) => Math.round(a + (255 - a) * el._w);
+      el.style.color = 'rgb(' + m(232) + ',' + m(44) + ',' + m(46) + ')';
+    });
+  }
+
+  vals() {
+    const s = this.state, set = (o) => () => this.setState(o);
+    const show = (i) => () => { this.svcTouched = true; if (this.state.svc !== i) this.setState({ svc: i }); this.kick(); };
+    const pick = (i) => () => { this.svcTouched = true; this.setState({ svc: i, subOpen: false, menuOpen: false }); };
+    const esc = (o) => (e) => { if (e.key === 'Escape') this.setState(o); };
+    return {
+      headerBg: s.scrolled ? '#231f20' : 'rgba(35,31,32,0)',
+      onWork: s.section === 'work', onAbout: s.section === 'about', onServices: s.section === 'services', onIp: s.section === 'ip', onContact: s.section === 'contact',
+      subOpen: s.subOpen, openSub: set({ subOpen: true }), closeSub: set({ subOpen: false }), keySub: esc({ subOpen: false }),
+      toggleSub: (e) => this.setState({ subOpen: e.detail === 0 ? !this.state.subOpen : true }),
+      blurSub: (e) => { if (!e.currentTarget.contains(e.relatedTarget)) this.setState({ subOpen: false }); },
+      menuOpen: s.menuOpen, openMenu: set({ menuOpen: true }), closeMenu: set({ menuOpen: false }), keyMenu: esc({ menuOpen: false }),
+      mobSubOpen: s.mobSubOpen, toggleMobSub: () => this.setState({ mobSubOpen: !this.state.mobSubOpen }),
+      pick0: pick(0), pick1: pick(1), pick2: pick(2),
+      show0: show(0), show1: show(1), show2: show(2),
+      svc0: s.svc === 0, svc1: s.svc === 1, svc2: s.svc === 2,
+      full: s.full, fullLabel: s.full ? 'Back to dots' : 'Show the footage', toggleFull: () => this.setState({ full: !this.state.full }, () => this.kick()),
+      pauseLabel: s.paused ? 'Play background' : 'Pause background',
+      pauseIcon: s.paused ? 'M4 2v12l10-6z' : 'M3 2h3.5v12H3zM9.5 2H13v12H9.5z',
+      togglePause: () => this.setState({ paused: !this.state.paused }, () => { this.syncVideo(); this.kick(); }),
+      shoxOpen: s.shoxOpen, openShox: set({ shoxOpen: true }), closeShox: set({ shoxOpen: false }), keyShox: esc({ shoxOpen: false })
+    };
+  }
+}
+
+new Site().start();
+</script>
+</body>
+</html>
