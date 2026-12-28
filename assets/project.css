@@ -49,6 +49,7 @@ header nav{height:80px;display:flex;align-items:center;justify-content:space-bet
 .film:hover img{transform:scale(1.025)}
 .film iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .play{position:absolute;left:clamp(12px,2vw,28px);bottom:clamp(12px,2vw,28px);display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 24px;border-radius:999px;background:#e82c2e;color:#fff;font-size:19px;font-weight:600;transition:background-color .15s ease,color .15s ease}
+.film.ink .play{background:#231f20}
 .film:hover .play{background:#fff;color:#231f20}
 .film:active .play{transform:scale(.98)}
 .lead{margin-top:clamp(48px,6vw,80px)}
@@ -72,6 +73,11 @@ blockquote{margin:36px 0 0;font:500 clamp(26px,3vw,40px)/1.25 Poppins,ui-sans-se
 .phone .screen{position:absolute;inset:.8% 2.2% .8% 2.4%;border-radius:15.5%/7.4%;overflow:hidden;background:#0d0809}
 .phone .screen img{display:block;width:100%;height:100%;object-fit:cover}
 .phone .frame{position:relative;display:block;width:100%;height:auto;pointer-events:none}
+.phone.fit{margin:0;flex-basis:260px}
+.phone.fit .body{position:relative}
+.phone.fit .screen img{object-fit:contain}
+figcaption b{display:block;color:#fff;font-weight:500}
+.phones.four{gap:clamp(16px,3vw,48px)}
 .results{padding:clamp(48px,6vw,80px) 0 clamp(64px,8vw,112px);border-top:1px solid rgba(255,255,255,.16)}
 .results dl{margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(28px,3vw,40px) clamp(16px,2vw,32px)}
 .results dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
@@ -97,5 +103,5 @@ footer img{height:88px;width:auto}
 address,.grey{font-style:normal;color:#a8a4a5}
 footer .link{display:inline-flex;align-items:center;min-height:44px}
 @media (max-width:860px){.desk{display:none}.mob{display:inline-flex}}
-@media (max-width:640px){.results dl{grid-template-columns:repeat(2,1fr)}.row.stack{flex-direction:column}.row.stack>*{flex:none;width:100%}}
+@media (max-width:640px){.results dl{grid-template-columns:repeat(2,1fr)}.phones.four{display:grid;grid-template-columns:1fr 1fr;gap:32px 20px}.row.stack{flex-direction:column}.row.stack>*{flex:none;width:100%}}
 @media (prefers-reduced-motion:reduce){.film img,.next b,.caret{transition:none}}

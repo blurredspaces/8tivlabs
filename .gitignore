@@ -2,3 +2,5 @@
 # Source media stays local. The site uses the optimized copies in assets/.
 /videos/
 /graphics/
+# Client recaps and decks stay local. This repo is public.
+/assets/*.pdf

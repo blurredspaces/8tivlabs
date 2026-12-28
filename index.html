@@ -141,11 +141,11 @@ section{scroll-margin-top:72px}
   <section id="work" style="padding: clamp(80px, 9vw, 128px) clamp(20px, 3vw, 40px);">
     <h2 style="margin: 0 0 clamp(32px, 4vw, 48px); font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Work</h2>
     <div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 48px clamp(16px, 2vw, 32px);">
-      <button class="tile" type="button" data-on-click="openShox" style="flex: 3 1 min(100%, 520px); min-width: 0; padding: 0; border: 0; background: none; color: #ffffff; font: inherit; text-align: left; cursor: pointer;">
+      <a class="tile" href="project/shox-z/" style="flex: 3 1 min(100%, 520px); min-width: 0; color: #ffffff;">
         <span style="display: block; overflow: hidden; border-radius: 2px;"><img src="assets/shox-z.jpg" alt="Nike Shox Z creator post on a phone, on an orange ground" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover;"></span>
         <span class="tile-t" style="display: block; margin-top: 16px; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Nike: Shox Z Creator Launch</span>
-        <span style="display: block; margin-top: 6px; color: #a8a4a5;">Creator campaign. Play the film.</span>
-      </button>
+        <span style="display: block; margin-top: 6px; color: #a8a4a5;">Creator campaign with Foot Locker</span>
+      </a>
       <a class="tile" href="project/nike-booker-americana/" style="flex: 2 1 min(100%, 340px); min-width: 0; color: #ffffff;">
         <span style="display: block; overflow: hidden; border-radius: 2px;"><img src="assets/work/booker-trucks.jpg" alt="Devin Booker standing between two vintage Chevrolet trucks" loading="lazy" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover;"></span>
         <span class="tile-t" style="display: block; margin-top: 16px; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Nike: Booker Americana</span>
@@ -180,9 +180,6 @@ section{scroll-margin-top:72px}
         <span class="tile-t" style="display: block; margin-top: 16px; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Amazon: The AWS SAM Story</span>
         <span style="display: block; margin-top: 6px; color: #a8a4a5;">Animated explainer</span>
       </a>
-    </div>
-    <div style="margin-top: clamp(48px, 6vw, 96px); border-top: 1px solid rgba(255,255,255,0.16);">
-      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 24px; padding: 24px 0; border-bottom: 1px solid rgba(255,255,255,0.16);"><h3 style="margin: 0; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Red Bull: [project name]</h3><span style="color: #a8a4a5;">Experiential activation</span></div>
     </div>
   </section>
 
@@ -274,23 +271,6 @@ section{scroll-margin-top:72px}
     <span style="color: #a8a4a5;">© 2026 8tivLabs</span>
   </footer>
 
-  <!-- Lightbox: Nike Shox Z -->
-  <div data-if="shoxOpen" hidden>
-    <div role="dialog" aria-modal="true" aria-label="Nike: Shox Z Creator Launch" data-on-keydown="keyShox" style="position: fixed; inset: 0; z-index: 50; display: flex; align-items: center; justify-content: center; padding: clamp(16px, 4vw, 56px); box-sizing: border-box;">
-      <button type="button" tabindex="-1" aria-label="Close film" data-on-click="closeShox" style="position: absolute; inset: 0; border: 0; padding: 0; background: rgba(13,8,9,0.94); cursor: pointer;"></button>
-      <div style="position: relative; width: 100%; max-width: 1200px; display: flex; flex-direction: column; gap: 16px;">
-        <div style="display: flex; justify-content: space-between; align-items: center; gap: 16px;">
-          <p style="margin: 0; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: clamp(18px, 2vw, 26px); letter-spacing: -0.02em;">Nike: Shox Z Creator Launch</p>
-          <button data-autofocus class="nav-item" type="button" data-on-click="closeShox" style="min-height: 48px; padding: 0 4px; border: 0; background: none; font: inherit; font-size: 18px; font-weight: 500; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; cursor: pointer;">Close</button>
-        </div>
-        <div style="position: relative; border-radius: 2px; overflow: hidden;">
-          <div data-film="1148143279" data-title="Nike: Shox Z Creator Launch" style="width: 100%; aspect-ratio: 16 / 9; background: #0d0809;"></div>
-        </div>
-        <a class="link" href="https://vimeo.com/1148143279" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; align-self: flex-start; min-height: 44px;">Open on Vimeo</a>
-      </div>
-    </div>
-  </div>
-
 </div>
 <script>
 const TAU = Math.PI * 2;
@@ -309,7 +289,7 @@ const MARK = [
 
 class Site {
   constructor() {
-    this.state = { scrolled: false, section: '', subOpen: false, menuOpen: false, mobSubOpen: true, shoxOpen: false, svc: 0, paused: false, full: false };
+    this.state = { scrolled: false, section: '', subOpen: false, menuOpen: false, mobSubOpen: true, svc: 0, paused: false, full: false };
     this.els = {};
     document.querySelectorAll('[data-ref]').forEach((el) => { this.els[el.dataset.ref] = el; });
     this.svcTouched = false;
@@ -696,7 +676,6 @@ class Site {
       pauseLabel: s.paused ? 'Play background' : 'Pause background',
       pauseIcon: s.paused ? 'M4 2v12l10-6z' : 'M3 2h3.5v12H3zM9.5 2H13v12H9.5z',
       togglePause: () => this.setState({ paused: !this.state.paused }, () => { this.syncVideo(); this.kick(); }),
-      shoxOpen: s.shoxOpen, openShox: set({ shoxOpen: true }), closeShox: set({ shoxOpen: false }), keyShox: esc({ shoxOpen: false })
     };
   }
 }
