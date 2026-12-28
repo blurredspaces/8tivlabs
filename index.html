@@ -361,7 +361,7 @@ class Site {
       const s = DOT * (small ? 0.75 : Math.max(1, W / 1700));
       const cols = Math.ceil(W / s) + 1, rows = Math.ceil(H / s) + 1, n = cols * rows;
       this.grid = { W: W, H: H, dpr: dpr, s: s, cols: cols, rows: rows, n: n, small: small, ox: new Float32Array(n), oy: new Float32Array(n), vx: new Float32Array(n), vy: new Float32Array(n) };
-      this.size = Math.min(H * 0.6, W * 0.82);
+      this.size = Math.min(H * 0.3, W * 0.41); // height of the hero 8
       const h = this.home(0);
       if (!this.parts) this.parts = MARK.map(() => ({ x: h.x, y: h.y, vx: 0, vy: 0 }));
     }
@@ -539,7 +539,7 @@ class Site {
       rad *= 0.35 + 0.65 * smooth(56, 130, hy);
       if (hx > W - (g.small ? W : 400)) rad *= 0.35 + 0.65 * smooth(70, 130, H - hy);
       if (rad < 0.45) continue;
-      const path = d < 1.0 ? near : d < 1.5 ? mid : far;
+      const path = d < 2 ? near : d < 3 ? mid : far;
       path.moveTo(x + rad, y);
       path.arc(x, y, rad, 0, TAU);
     }
