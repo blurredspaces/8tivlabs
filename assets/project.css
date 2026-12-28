@@ -103,5 +103,5 @@ footer img{height:88px;width:auto}
 address,.grey{font-style:normal;color:#a8a4a5}
 footer .link{display:inline-flex;align-items:center;min-height:44px}
 @media (max-width:860px){.desk{display:none}.mob{display:inline-flex}}
-@media (max-width:640px){.results dl{grid-template-columns:repeat(2,1fr)}.phones.four{display:grid;grid-template-columns:1fr 1fr;gap:32px 20px}.row.stack{flex-direction:column}.row.stack>*{flex:none;width:100%}}
+@media (max-width:640px){.credits li span{flex-basis:100%}.results dl{grid-template-columns:repeat(2,1fr)}.phones.four{display:grid;grid-template-columns:1fr 1fr;gap:32px 20px}.row.stack{flex-direction:column}.row.stack>*{flex:none;width:100%}}
 @media (prefers-reduced-motion:reduce){.film img,.next b,.caret{transition:none}}
