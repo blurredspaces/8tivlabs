@@ -49,7 +49,7 @@ section{scroll-margin-top:72px}
   .mob{display:flex !important}
   .hold-hint{display:none !important}
 }
-@media (prefers-reduced-motion: no-preference){html{scroll-behavior:smooth}}
+@media (prefers-reduced-motion: no-preference){html.loaded{scroll-behavior:smooth}}
 @media (prefers-reduced-motion: reduce){
   .svc,.tile img,.caret,.ctl,.solid{transition:none}
 }
@@ -146,15 +146,42 @@ section{scroll-margin-top:72px}
         <span class="tile-t" style="display: block; margin-top: 16px; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Nike: Shox Z Creator Launch</span>
         <span style="display: block; margin-top: 6px; color: #a8a4a5;">Creator campaign. Play the film.</span>
       </button>
-      <div style="flex: 2 1 min(100%, 340px); min-width: 0;">
-        <img src="assets/aws-still.jpg" alt="Animated host in a grey AWS hoodie, standing in a warehouse" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 2px;">
-        <h3 style="margin: 16px 0 0; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Amazon: The AWS SAM Story</h3>
-        <p style="margin: 6px 0 0; color: #a8a4a5;">Film and motion graphics</p>
-      </div>
+      <a class="tile" href="project/nike-booker-americana/" style="flex: 2 1 min(100%, 340px); min-width: 0; color: #ffffff;">
+        <span style="display: block; overflow: hidden; border-radius: 2px;"><img src="assets/work/booker-trucks.jpg" alt="Devin Booker standing between two vintage Chevrolet trucks" loading="lazy" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover;"></span>
+        <span class="tile-t" style="display: block; margin-top: 16px; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Nike: Booker Americana</span>
+        <span style="display: block; margin-top: 6px; color: #a8a4a5;">Film for the 2024 Paris Olympics on NBC</span>
+      </a>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 48px clamp(16px, 2vw, 32px); margin-top: clamp(48px, 5vw, 72px);">
+      <a class="tile" href="project/pdx/" style="flex: 2 1 min(100%, 340px); min-width: 0; color: #ffffff;">
+        <span style="display: block; overflow: hidden; border-radius: 2px;"><img src="assets/work/pdx-jerseys.jpg" alt="Two fans in the locker room holding City Edition jerseys" loading="lazy" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover;"></span>
+        <span class="tile-t" style="display: block; margin-top: 16px; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Nike: PDX Super Fan Experience</span>
+        <span style="display: block; margin-top: 6px; color: #a8a4a5;">Experiential event and film</span>
+      </a>
+      <a class="tile" href="project/clepal/" style="flex: 3 1 min(100%, 520px); min-width: 0; color: #ffffff;">
+        <span style="display: block; overflow: hidden; border-radius: 2px;"><img src="assets/work/pal-lavar-set.jpg" alt="Young player seated on a gym floor under purple light, seen past film cameras" loading="lazy" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover;"></span>
+        <span class="tile-t" style="display: block; margin-top: 16px; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Nike: Elevating The Promise</span>
+        <span style="display: block; margin-top: 6px; color: #a8a4a5;">Emmy nominated film series with Cleveland PAL</span>
+      </a>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 48px clamp(16px, 2vw, 32px); margin-top: clamp(48px, 5vw, 72px);">
+      <a class="tile" href="project/nike-ho22/" style="flex: 1 1 min(100%, 300px); min-width: 0; color: #ffffff;">
+        <span style="display: block; overflow: hidden; border-radius: 2px;"><img src="assets/work/city-court.jpg" alt="Player on an outdoor court with a City Edition box set" loading="lazy" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover;"></span>
+        <span class="tile-t" style="display: block; margin-top: 16px; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Nike: City Edition Box Set</span>
+        <span style="display: block; margin-top: 6px; color: #a8a4a5;">Product development and film</span>
+      </a>
+      <a class="tile" href="project/thrive/" style="flex: 1 1 min(100%, 300px); min-width: 0; color: #ffffff;">
+        <span style="display: block; overflow: hidden; border-radius: 2px;"><img src="assets/work/thrive-curie.jpg" alt="Three students in a classroom holding a robot they built" loading="lazy" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover;"></span>
+        <span class="tile-t" style="display: block; margin-top: 16px; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Thrive Chicago: Chicago Public Schools</span>
+        <span style="display: block; margin-top: 6px; color: #a8a4a5;">Student film program</span>
+      </a>
+      <a class="tile" href="project/aws/" style="flex: 1 1 min(100%, 300px); min-width: 0; color: #ffffff;">
+        <span style="display: block; overflow: hidden; border-radius: 2px;"><img src="assets/work/aws-rocket.jpg" alt="Illustration of the AWS SAM squirrel riding a rocket" loading="lazy" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover;"></span>
+        <span class="tile-t" style="display: block; margin-top: 16px; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Amazon: The AWS SAM Story</span>
+        <span style="display: block; margin-top: 6px; color: #a8a4a5;">Animated explainer</span>
+      </a>
     </div>
     <div style="margin-top: clamp(48px, 6vw, 96px); border-top: 1px solid rgba(255,255,255,0.16);">
-      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 24px; padding: 24px 0; border-bottom: 1px solid rgba(255,255,255,0.16);"><h3 style="margin: 0; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Nike: Booker Americana</h3><span style="color: #a8a4a5;">Brand campaign, film</span></div>
-      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 24px; padding: 24px 0; border-bottom: 1px solid rgba(255,255,255,0.16);"><h3 style="margin: 0; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Thrive Chicago: [project name]</h3><span style="color: #a8a4a5;">Youth initiative</span></div>
       <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 24px; padding: 24px 0; border-bottom: 1px solid rgba(255,255,255,0.16);"><h3 style="margin: 0; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Red Bull: [project name]</h3><span style="color: #a8a4a5;">Experiential activation</span></div>
     </div>
   </section>
@@ -174,6 +201,9 @@ section{scroll-margin-top:72px}
   </section>
 
   <!-- Services -->
+  <span id="creator-culture-strategy" style="display: block; scroll-margin-top: 72px;"></span>
+  <span id="production" style="display: block; scroll-margin-top: 72px;"></span>
+  <span id="branding-design" style="display: block; scroll-margin-top: 72px;"></span>
   <section id="services" style="padding: clamp(64px, 7vw, 96px) clamp(20px, 3vw, 40px); background: #0d0809;">
     <h2 style="margin: 0 0 24px; font-family: Poppins, ui-sans-serif, sans-serif; font-weight: 500; font-size: 26px; line-height: 1.2; letter-spacing: -0.02em;">Services</h2>
     <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px clamp(32px, 5vw, 80px);">
@@ -217,7 +247,7 @@ section{scroll-margin-top:72px}
     <address style="font-style: normal; color: #a8a4a5;">207 E. Ohio St., Suite 150<br>Chicago, IL</address>
     <div style="display: flex; flex-wrap: wrap; gap: 0 24px;">
       <a class="link" href="#instagram" style="display: inline-flex; align-items: center; min-height: 44px;">Instagram</a>
-      <a class="link" href="#linkedin" style="display: inline-flex; align-items: center; min-height: 44px;">LinkedIn</a>
+      <a class="link" href="https://www.linkedin.com/company/8tiv-labs/" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 44px;">LinkedIn</a>
       <a class="link" href="#vimeo" style="display: inline-flex; align-items: center; min-height: 44px;">Vimeo</a>
     </div>
     <span style="color: #a8a4a5;">© 2026 8tivLabs</span>
@@ -319,6 +349,9 @@ class Site {
     this.on(document, 'visibilitychange', () => this.kick());
     this.resize();
     this.onScroll();
+    // Project pages link straight to one service, e.g. index.html#production
+    const svc = ['creator-culture-strategy', 'production', 'branding-design'].indexOf(location.hash.slice(1));
+    if (svc >= 0) this.vals()['pick' + svc]();
     this.syncVideo();
     this.kick();
     fetch(HALFTONE_URL).then((r) => r.json()).then((j) => {
@@ -644,6 +677,8 @@ class Site {
 }
 
 new Site().start();
+// Smooth scrolling waits for the load, or it cancels the jump when arriving on a link like index.html#work
+window.addEventListener('load', () => setTimeout(() => document.documentElement.classList.add('loaded'), 300));
 </script>
 </body>
 </html>
